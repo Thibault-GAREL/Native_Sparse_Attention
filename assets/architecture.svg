@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" preserveAspectRatio="xMidYMid meet">
+  <title>NSA overview: three parallel attention branches combined by a gate</title>
+  <defs><marker id="ah3B82F6" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#3B82F6"/></marker><marker id="ahEC4899" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#EC4899"/></marker><marker id="ah8B5CF6" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#8B5CF6"/></marker><marker id="ah94A3B8" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#94A3B8"/></marker></defs>
+  <rect width="1200" height="500" fill="#FFFFFF"/>
+  <text x="52" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#64748B" text-anchor="start">keys k<tspan font-size="12.92" dy="5.32">:t</tspan><tspan dy="-5.32"> and values v</tspan><tspan font-size="12.92" dy="5.32">:t</tspan><tspan dy="-5.32"> of all past tokens, split into contiguous blocks</tspan></text>
+  <rect x="52" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="82" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="112" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="142" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="192" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="222" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="252" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="282" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="332" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="362" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="392" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="422" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="327" y="35" width="126" height="36" rx="7" fill="none" stroke="#EC4899" stroke-width="2.5"/>
+  <rect x="472" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="502" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="532" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="562" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="612" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="642" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="672" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="702" y="40" width="26" height="26" rx="4" fill="#FDF2F8" stroke="#EC4899" stroke-width="1.3"/>
+  <rect x="607" y="35" width="126" height="36" rx="7" fill="none" stroke="#EC4899" stroke-width="2.5"/>
+  <rect x="752" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="782" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="812" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="842" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="892" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="922" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="952" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="982" y="40" width="26" height="26" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="1032" y="40" width="26" height="26" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.3"/>
+  <rect x="1062" y="40" width="26" height="26" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.3"/>
+  <rect x="1092" y="40" width="26" height="26" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.3"/>
+  <rect x="1122" y="40" width="26" height="26" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.3"/>
+  <rect x="1027" y="35" width="126" height="36" rx="7" fill="none" stroke="#8B5CF6" stroke-width="2.5"/>
+  <path d="M 250,73 L 250,108" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <text x="260" y="100" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1D4ED8" text-anchor="start">all blocks</text>
+  <path d="M 670,73 L 670,108" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahEC4899)"/>
+  <path d="M 390,73 L 390,77.5 Q 390,82 394.5,82 L 507,82 Q 520,82 520,95 L 520,108" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahEC4899)"/>
+  <text x="680" y="100" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#9D174D" text-anchor="start">top-n blocks</text>
+  <path d="M 1090,73 L 1090,108" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah8B5CF6)"/>
+  <text x="1080" y="100" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#6D28D9" text-anchor="end">most recent tokens</text>
+  <rect x="40" y="110" width="352" height="142" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="56" y="124" width="159.08" height="32" rx="16" fill="#3B82F6"/>
+  <text x="135.54" y="146.84" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Compression</text>
+  <rect x="252.28" y="126" width="123.72" height="28" rx="14" fill="#1E293B"/>
+  <text x="314.14" y="145.76" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">l = 32, d = 16</text>
+  <text x="216" y="190" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1D4ED8" text-anchor="middle">a coarse summary of every block</text>
+  <rect x="424" y="110" width="352" height="142" rx="14" fill="#FDF2F8" stroke="#EC4899" stroke-width="2"/>
+  <rect x="440" y="124" width="119.81" height="32" rx="16" fill="#EC4899"/>
+  <text x="499.91" y="146.84" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Selection</text>
+  <rect x="626.78" y="126" width="133.22" height="28" rx="14" fill="#1E293B"/>
+  <text x="693.39" y="145.76" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">n = 16, l′ = 64</text>
+  <text x="600" y="190" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#9D174D" text-anchor="middle">full detail of the most useful blocks</text>
+  <rect x="808" y="110" width="352" height="142" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="824" y="124" width="175.8" height="32" rx="16" fill="#8B5CF6"/>
+  <text x="911.9" y="146.84" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Sliding window</text>
+  <rect x="1058.44" y="126" width="85.56" height="28" rx="14" fill="#1E293B"/>
+  <text x="1101.22" y="145.76" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">w = 512</text>
+  <text x="984" y="190" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#6D28D9" text-anchor="middle">the local neighbourhood</text>
+  <rect x="84" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="118" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="152" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="186" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="220" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="254" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="288" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="322" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="475" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="505" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="535" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="565" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="609" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="639" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="669" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="699" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="911" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="941" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="971" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="1001" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="1031" y="204" width="26" height="26" rx="4" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <path d="M 216,254 L 216,288" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="66" y="290" width="300" height="48" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="80" y="301" width="26" height="26" rx="4" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+  <text x="118" y="321" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1E293B" text-anchor="start">Attn(q<tspan font-size="13.6" dy="5.6">t</tspan><tspan dy="-5.6">, K̃</tspan><tspan font-size="13.6" dy="-7.6">cmp</tspan><tspan dy="7.6">, Ṽ</tspan><tspan font-size="13.6" dy="-7.6">cmp</tspan><tspan dy="7.6">)</tspan></text>
+  <path d="M 216,340 L 216,358" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah94A3B8)"/>
+  <circle cx="216" cy="376" r="16" fill="#FEF9C3" stroke="#EAB308" stroke-width="2"/>
+  <text x="216" y="383" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#975A13" text-anchor="middle" font-weight="bold">×</text>
+  <text x="240" y="383" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#975A13" text-anchor="start" font-weight="bold">g<tspan font-size="13.6" dy="-7.6">cmp</tspan><tspan dy="7.6"></tspan></text>
+  <path d="M 600,254 L 600,288" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahEC4899)"/>
+  <rect x="450" y="290" width="300" height="48" rx="10" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+  <rect x="464" y="301" width="26" height="26" rx="4" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+  <text x="502" y="321" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1E293B" text-anchor="start">Attn(q<tspan font-size="13.6" dy="5.6">t</tspan><tspan dy="-5.6">, K̃</tspan><tspan font-size="13.6" dy="-7.6">slc</tspan><tspan dy="7.6">, Ṽ</tspan><tspan font-size="13.6" dy="-7.6">slc</tspan><tspan dy="7.6">)</tspan></text>
+  <path d="M 600,340 L 600,358" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah94A3B8)"/>
+  <circle cx="600" cy="376" r="16" fill="#FEF9C3" stroke="#EAB308" stroke-width="2"/>
+  <text x="600" y="383" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#975A13" text-anchor="middle" font-weight="bold">×</text>
+  <text x="624" y="383" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#975A13" text-anchor="start" font-weight="bold">g<tspan font-size="13.6" dy="-7.6">slc</tspan><tspan dy="7.6"></tspan></text>
+  <path d="M 984,254 L 984,288" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah8B5CF6)"/>
+  <rect x="834" y="290" width="300" height="48" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="848" y="301" width="26" height="26" rx="4" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+  <text x="886" y="321" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1E293B" text-anchor="start">Attn(q<tspan font-size="13.6" dy="5.6">t</tspan><tspan dy="-5.6">, K̃</tspan><tspan font-size="13.6" dy="-7.6">win</tspan><tspan dy="7.6">, Ṽ</tspan><tspan font-size="13.6" dy="-7.6">win</tspan><tspan dy="7.6">)</tspan></text>
+  <path d="M 984,340 L 984,358" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah94A3B8)"/>
+  <circle cx="984" cy="376" r="16" fill="#FEF9C3" stroke="#EAB308" stroke-width="2"/>
+  <text x="984" y="383" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#975A13" text-anchor="middle" font-weight="bold">×</text>
+  <text x="1008" y="383" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#975A13" text-anchor="start" font-weight="bold">g<tspan font-size="13.6" dy="-7.6">win</tspan><tspan dy="7.6"></tspan></text>
+  <path d="M 216,394 L 216,440 Q 216,454 230,454 L 358,454" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah94A3B8)"/>
+  <path d="M 600,394 L 600,426" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah94A3B8)"/>
+  <path d="M 984,394 L 984,440 Q 984,454 970,454 L 842,454" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah94A3B8)"/>
+  <rect x="360" y="428" width="480" height="52" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="600" y="462" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#065F46" text-anchor="middle"><tspan font-weight="bold">Gated output</tspan>   o<tspan font-size="14.28" dy="5.88">t</tspan><tspan dy="-5.88">* = Σ</tspan><tspan font-size="14.28" dy="5.88">c</tspan><tspan dy="-5.88"> g</tspan><tspan font-size="14.28" dy="-7.98">c</tspan><tspan dy="7.98"> · Attn(q</tspan><tspan font-size="14.28" dy="5.88">t</tspan><tspan dy="-5.88">, K̃</tspan><tspan font-size="14.28" dy="-7.98">c</tspan><tspan dy="7.98">, Ṽ</tspan><tspan font-size="14.28" dy="-7.98">c</tspan><tspan dy="7.98">)</tspan></text>
+</svg>

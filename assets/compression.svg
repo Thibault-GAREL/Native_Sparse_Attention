@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" preserveAspectRatio="xMidYMid meet">
+  <title>Branch 1: token compression</title>
+  <defs><marker id="ah3B82F6" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#3B82F6"/></marker><marker id="ahF97316" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#F97316"/></marker><marker id="ah10B981" markerWidth="6" markerHeight="5" refX="5.2" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#10B981"/></marker></defs>
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <text x="40" y="24" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#64748B" text-anchor="start">keys k<tspan font-size="12.92" dy="5.32">1</tspan><tspan dy="-5.32"> … k</tspan><tspan font-size="12.92" dy="5.32">t</tspan><tspan dy="-5.32"> (values are compressed the same way)</tspan></text>
+  <rect x="40" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="80" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="120" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="160" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="200" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="240" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="280" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="320" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="360" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="400" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="440" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="480" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="520" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="560" y="38" width="34" height="34" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <path d="M 40,75 L 40,80 Q 40,84 44,84 L 190,84 Q 194,84 194,80 L 194,75" fill="none" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+  <path d="M 120,93 L 120,98 Q 120,102 124,102 L 270,102 Q 274,102 274,98 L 274,93" fill="none" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
+  <path d="M 200,75 L 200,80 Q 200,84 204,84 L 350,84 Q 354,84 354,80 L 354,75" fill="none" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+  <path d="M 280,93 L 280,98 Q 280,102 284,102 L 430,102 Q 434,102 434,98 L 434,93" fill="none" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
+  <path d="M 360,75 L 360,80 Q 360,84 364,84 L 510,84 Q 514,84 514,80 L 514,75" fill="none" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+  <path d="M 440,93 L 440,98 Q 440,102 444,102 L 590,102 Q 594,102 594,98 L 594,93" fill="none" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
+  <text x="616" y="66" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1D4ED8" text-anchor="start">block length</text>
+  <text x="616" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1D4ED8" text-anchor="start" font-weight="bold">l = 32 tokens</text>
+  <text x="616" y="116" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1D4ED8" text-anchor="start" font-weight="bold">stride d = 16</text>
+  <text x="616" y="138" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1D4ED8" text-anchor="start">(blocks overlap)</text>
+  <rect x="40" y="146" width="554" height="46" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="317" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1D4ED8" text-anchor="middle"><tspan font-weight="bold">φ</tspan> : small MLP + intra-block position encoding</text>
+  <path d="M 117,86 L 117,144" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <path d="M 197,104 L 197,144" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <path d="M 277,86 L 277,144" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <path d="M 357,104 L 357,144" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <path d="M 437,86 L 437,144" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <path d="M 517,104 L 517,144" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <path d="M 117,194 L 117,226" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="100" y="228" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <path d="M 197,194 L 197,226" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="180" y="228" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <path d="M 277,194 L 277,226" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="260" y="228" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <path d="M 357,194 L 357,226" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="340" y="228" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <path d="M 437,194 L 437,226" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="420" y="228" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <path d="M 517,194 L 517,226" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah3B82F6)"/>
+  <rect x="500" y="228" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="616" y="244" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1D4ED8" text-anchor="start" font-weight="bold">K̃<tspan font-size="14.96" dy="-8.36">cmp</tspan><tspan dy="8.36"></tspan></text>
+  <text x="616" y="268" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1D4ED8" text-anchor="start">one key per block</text>
+  <rect x="98" y="300" width="496" height="146" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="114" y="328" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1E293B" text-anchor="start">scores  p<tspan font-size="12.92" dy="5.32">t</tspan><tspan font-size="12.92" dy="-12.54">cmp</tspan><tspan dy="7.22"> = softmax(q</tspan><tspan font-size="12.92" dy="5.32">t</tspan><tspan font-size="12.92" dy="-12.54">T</tspan><tspan dy="7.22"> K̃</tspan><tspan font-size="12.92" dy="-7.22">cmp</tspan><tspan dy="7.22">)</tspan></text>
+  <path d="M 117,264 L 117,298" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6" marker-end="url(#ah3B82F6)"/>
+  <rect x="103" y="416" width="28" height="16" rx="3" fill="#3B82F6" fill-opacity="0.85"/>
+  <path d="M 197,264 L 197,298" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6" marker-end="url(#ah3B82F6)"/>
+  <rect x="183" y="396" width="28" height="36" rx="3" fill="#3B82F6" fill-opacity="0.85"/>
+  <path d="M 277,264 L 277,298" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6" marker-end="url(#ah3B82F6)"/>
+  <rect x="263" y="420" width="28" height="12" rx="3" fill="#3B82F6" fill-opacity="0.85"/>
+  <path d="M 357,264 L 357,298" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6" marker-end="url(#ah3B82F6)"/>
+  <rect x="343" y="364" width="28" height="68" rx="3" fill="#EC4899" fill-opacity="0.85"/>
+  <path d="M 437,264 L 437,298" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6" marker-end="url(#ah3B82F6)"/>
+  <rect x="423" y="408" width="28" height="24" rx="3" fill="#3B82F6" fill-opacity="0.85"/>
+  <path d="M 517,264 L 517,298" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6" marker-end="url(#ah3B82F6)"/>
+  <rect x="503" y="380" width="28" height="52" rx="3" fill="#EC4899" fill-opacity="0.85"/>
+  <rect x="36" y="356" width="34" height="34" rx="4" fill="#FFEDD5" stroke="#F97316" stroke-width="2.5"/>
+  <text x="53" y="416" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#9A3412" text-anchor="middle" font-weight="bold">q<tspan font-size="14.28" dy="5.88">t</tspan><tspan dy="-5.88"></tspan></text>
+  <path d="M 72,373 L 96,373" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahF97316)"/>
+  <path d="M 596,373 L 638,373" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah10B981)"/>
+  <rect x="640" y="356" width="34" height="34" rx="4" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+  <text x="657" y="416" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#065F46" text-anchor="middle" font-weight="bold">o<tspan font-size="14.28" dy="-7.98">cmp</tspan><tspan dy="7.98"></tspan></text>
+  <text x="346" y="482" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9D174D" text-anchor="middle">highest scores (pink) are reused by Branch 2 to choose blocks</text>
+</svg>
