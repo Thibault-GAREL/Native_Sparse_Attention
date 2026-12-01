@@ -14,7 +14,7 @@
 
 ## 📝 Project Description
 
-Attention reads every past token, so a context 8 times longer costs 64 times more scores. **[Native Sparse Attention](https://arxiv.org/abs/2502.11089)** (NSA, DeepSeek-AI and Peking University, best paper at ACL 2025) lets each query read about **5.6 k tokens instead of 65 k**, and the sparse model ends up **as good as or better than** full attention. The whole trick is in the word native: the sparsity is learned from pretraining, and it is built around the way a GPU reads memory. These notes follow the 13 minute talk I gave on the paper for the ALTEGRAD course at École polytechnique, and every picture below is one of its slides ([full deck](docs/slides.pdf)).
+Attention reads every past token, so a context 8 times longer costs 64 times more scores. **[Native Sparse Attention](https://arxiv.org/abs/2502.11089)** (NSA, DeepSeek-AI and Peking University, best paper at ACL 2025) lets each query read about **5.6 k tokens instead of 65 k**, and the sparse model ends up **as good as or better than** full attention. The whole trick is in the word native: the sparsity is learned from pretraining, and it is built around the way a GPU reads memory. These notes follow the 13 minute talk I gave on the paper for the ALTEGRAD course at École polytechnique, and every picture below is one of its slides ([slides in PDF](docs/slides.pdf)).
 
 ---
 
